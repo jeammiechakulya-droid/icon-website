@@ -1,0 +1,67 @@
+#team {
+  background-color: #e6f2ff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.team-list {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 30px;
+}
+
+.team-list li {
+  background-color: white;
+  margin: 10px auto;
+  padding: 15px 20px;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  text-align: left;
+}
+#join {
+  background: #f4f9ff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#join form {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+#join label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  text-align: left;
+}
+
+#join input,
+#join textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#join button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #1e6fd9;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#join button:hover {
+  background: #1558ad;
+}
